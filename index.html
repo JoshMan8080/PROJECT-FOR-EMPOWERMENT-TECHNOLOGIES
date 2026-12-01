@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An interactive virtual museum exploring the evolution of the World Wide Web: Web 1.0, Web 2.0, and Web 3.0.">
+  <meta name="theme-color" content="#080b18">
+  <title>Future Web Museum | Joshua S. Mandar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Future Web Museum home">
+      <span class="brand-mark">W<span>.</span></span>
+      <span>FUTURE<span class="muted">/</span>WEB MUSEUM</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#web1" class="nav-link">Web 1.0</a>
+      <a href="#web2" class="nav-link">Web 2.0</a>
+      <a href="#web3" class="nav-link">Web 3.0</a>
+      <a href="#timeline" class="nav-link">Timeline</a>
+      <a href="#impact" class="nav-link">Student Impact</a>
+    </nav>
+    <a class="top-visit" href="#galleries">Explore <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse"></span> AN INTERACTIVE DIGITAL EXHIBITION</div>
+        <h1>The Web<br>Through <em>Time.</em></h1>
+        <p class="hero-lede">Travel through the evolution of the World Wide Web — from simple read-only pages to a connected, intelligent, and decentralized digital world.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#galleries">Enter the Museum <span>↗</span></a>
+          <a class="text-link" href="#timeline">View the timeline <span>↓</span></a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>03</strong><span>WEB GENERATIONS</span></div>
+          <div><strong>30+</strong><span>YEARS OF CHANGE</span></div>
+          <div><strong>01</strong><span>DIGITAL JOURNEY</span></div>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="core-card">
+          <div class="core-top"><span>WORLD WIDE WEB</span><span class="live-dot">● LIVE EXHIBIT</span></div>
+          <div class="globe">
+            <div class="globe-line horizontal"></div><div class="globe-line vertical"></div>
+            <div class="globe-ring"></div><div class="globe-ring second"></div>
+            <span class="globe-node node-a"></span><span class="globe-node node-b"></span><span class="globe-node node-c"></span>
+          </div>
+          <div class="core-bottom"><span>1989 — NOW</span><span>EVOLUTION IN MOTION</span></div>
+        </div>
+        <div class="floating-tag tag-one">01 / READ</div>
+        <div class="floating-tag tag-two">02 / PARTICIPATE</div>
+        <div class="floating-tag tag-three">03 / CONNECT</div>
+      </div>
+      <div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="intro section" id="galleries">
+      <div class="section-kicker">01 — THE EXHIBITION</div>
+      <div class="intro-heading">
+        <h2>Three eras.<br><em>One connected world.</em></h2>
+        <p>Each generation changed how people use the internet. Explore the defining features, examples, milestones, and effects on students.</p>
+      </div>
+      <div class="gallery-grid">
+        <a class="gallery-card web-one-card reveal" href="#web1">
+          <div class="card-number">01</div><div class="mini-window old-window"><div class="window-bar">◉ ◉ ◉ <span>MY FIRST WEBSITE</span></div><div class="old-content"><b>WELCOME!</b><i></i><i></i><small>LINK 01　 LINK 02</small></div></div>
+          <div class="card-info"><span>1990s — EARLY 2000s</span><h3>Web 1.0</h3><p>The read-only web</p><b class="card-arrow">↗</b></div>
+        </a>
+        <a class="gallery-card web-two-card reveal" href="#web2">
+          <div class="card-number">02</div><div class="mini-window social-window"><div class="social-head"><span>●</span> social space</div><div class="social-post"><b>What’s happening?</b><div class="post-lines"></div><div class="post-reactions">♡　↗　☻</div></div><div class="social-tiles"><i></i><i></i><i></i></div></div>
+          <div class="card-info"><span>MID-2000s — 2010s</span><h3>Web 2.0</h3><p>The read-write web</p><b class="card-arrow">↗</b></div>
+        </a>
+        <a class="gallery-card web-three-card reveal" href="#web3">
+          <div class="card-number">03</div><div class="mini-window cube-window"><div class="cube">◇</div><div class="cube-caption">DECENTRALIZED<br>NETWORK</div><div class="cube-orbit"></div></div>
+          <div class="card-info"><span>EMERGING / DEVELOPING</span><h3>Web 3.0</h3><p>The semantic & decentralized web</p><b class="card-arrow">↗</b></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="era-section section" id="web1">
+      <div class="era-label"><span>GALLERY 01</span><span>THE BEGINNING</span></div>
+      <div class="era-layout">
+        <div class="era-copy reveal">
+          <div class="section-kicker">1990s — EARLY 2000s</div>
+          <h2>Web <em>1.0</em></h2>
+          <p class="era-tagline">A library of pages. A world of information.</p>
+          <p>Web 1.0 was the earliest widely used stage of the World Wide Web. Most websites were static: visitors mainly read information, while only the website owner or publisher could update the content.</p>
+          <div class="fact-line"><span class="fact-icon">◉</span><span><b>Core idea</b> — Read-only access to mostly static information.</span></div>
+        </div>
+        <div class="era-visual visual-one reveal">
+          <div class="browser-frame">
+            <div class="browser-top"><span class="traffic">● ● ●</span><span class="address">http://welcome.to/the-web</span><span>⋯</span></div>
+            <div class="browser-page"><div class="retro-title">WELCOME TO<br>THE WORLD WIDE WEB!</div><div class="retro-rule"></div><div class="retro-columns"><div><div class="retro-image">WWW</div><b>About this site</b><p>Explore pages and discover information.</p></div><div><b>Information</b><p>Simple text, links, and basic images.</p><u>Click here</u><br><u>More links</u></div></div><div class="retro-footer">Last updated: 1998　|　Best viewed on a desktop</div></div>
+          </div>
+          <span class="visual-caption">FIG 01. A simplified static website interface</span>
+        </div>
+      </div>
+      <div class="details-grid">
+        <article class="detail-panel"><span class="panel-index">A / FEATURES</span><h3>Built to be read</h3><ul><li>Mostly static HTML pages</li><li>Limited user interaction</li><li>Content controlled by site owners</li><li>Basic hyperlinks and navigation</li><li>Early pages often had simple layouts</li></ul></article>
+        <article class="detail-panel"><span class="panel-index">B / EXAMPLES</span><h3>Early web experiences</h3><div class="example-list"><div><b>Early personal websites</b><span>Individually published pages</span></div><div><b>GeoCities</b><span>User-created homepage communities</span></div><div><b>Britannica Online</b><span>Digital reference information</span></div><div><b>Early Yahoo! Directory</b><span>Human-organized web links</span></div></div></article>
+        <article class="detail-panel"><span class="panel-index">C / STUDENT IMPACT</span><h3>Finding information</h3><p>Students could access online reference materials and read educational content beyond printed books. However, collaboration and direct participation were limited compared with later web generations.</p><div class="impact-chip">LEARNING · READING · DISCOVERY</div></article>
+      </div>
+    </section>
+
+    <section class="era-section era-two section" id="web2">
+      <div class="era-label"><span>GALLERY 02</span><span>THE SOCIAL REVOLUTION</span></div>
+      <div class="era-layout reverse">
+        <div class="era-copy reveal">
+          <div class="section-kicker">MID-2000s — 2010s</div>
+          <h2>Web <em>2.0</em></h2>
+          <p class="era-tagline">From browsing alone to creating together.</p>
+          <p>Web 2.0 describes the growth of interactive websites and platforms where users create, share, comment on, and collaborate around content. The web became more participatory and social.</p>
+          <div class="fact-line"><span class="fact-icon">◎</span><span><b>Core idea</b> — Read and write; users participate and contribute.</span></div>
+        </div>
+        <div class="era-visual visual-two reveal">
+          <div class="app-stack">
+            <div class="app-card app-back"><span class="app-symbol">▶</span><b>VIDEO</b><small>Watch & share</small></div>
+            <div class="app-card app-mid"><span class="app-symbol">✎</span><b>COMMUNITY</b><small>Write together</small></div>
+            <div class="app-card app-front"><div class="profile-row"><span class="avatar">J</span><span><b>Community feed</b><small>People are sharing ideas</small></span><span class="dots">•••</span></div><div class="feed-art"><span>CREATE</span><span>SHARE</span><span>CONNECT</span></div><div class="feed-actions">♡　↗　☻　　💬</div></div>
+          </div>
+          <span class="visual-caption">FIG 02. User-generated content and social platforms</span>
+        </div>
+      </div>
+      <div class="details-grid">
+        <article class="detail-panel"><span class="panel-index">A / FEATURES</span><h3>Made for participation</h3><ul><li>User-generated content</li><li>Comments, likes, and sharing</li><li>Social networking and online communities</li><li>Collaborative tools and cloud services</li><li>Dynamic and interactive interfaces</li></ul></article>
+        <article class="detail-panel"><span class="panel-index">B / EXAMPLES</span><h3>Platforms people use</h3><div class="example-list"><div><b>Facebook</b><span>Social networking and sharing</span></div><div><b>YouTube</b><span>Video publishing and viewing</span></div><div><b>Wikipedia</b><span>Collaboratively edited encyclopedia</span></div><div><b>Google Docs</b><span>Real-time document collaboration</span></div></div></article>
+        <article class="detail-panel"><span class="panel-index">C / STUDENT IMPACT</span><h3>Learning together</h3><p>Students can join online discussions, share schoolwork, collaborate on documents, watch lessons, and communicate with classmates and teachers. They must also evaluate sources and practice responsible online behavior.</p><div class="impact-chip">COLLABORATION · CREATIVITY · COMMUNICATION</div></article>
+      </div>
+    </section>
+
+    <section class="era-section era-three section" id="web3">
+      <div class="era-label"><span>GALLERY 03</span><span>THE EMERGING WEB</span></div>
+      <div class="era-layout">
+        <div class="era-copy reveal">
+          <div class="section-kicker">EMERGING / DEVELOPING</div>
+          <h2>Web <em>3.0</em></h2>
+          <p class="era-tagline">A more intelligent and user-oriented web.</p>
+          <p>Web 3.0 is a developing vision of the web. It is often associated with machine-readable data and intelligent services (the Semantic Web), and also with decentralized technologies that aim to give users more control over digital assets and identity.</p>
+          <div class="fact-line"><span class="fact-icon">✧</span><span><b>Core idea</b> — More meaningful data, intelligent services, and decentralization.</span></div>
+        </div>
+        <div class="era-visual visual-three reveal">
+          <div class="network-art"><div class="network-center">WEB<br><b>3.0</b></div><div class="network-node n1">AI</div><div class="network-node n2">DATA</div><div class="network-node n3">◈</div><div class="network-node n4">ID</div><div class="network-node n5">∞</div><svg viewBox="0 0 500 390" aria-hidden="true"><path d="M250 195 L95 70 M250 195 L400 70 M250 195 L70 300 M250 195 L420 300 M250 195 L250 25" /></svg></div>
+          <span class="visual-caption">FIG 03. Conceptual illustration of connected technologies</span>
+        </div>
+      </div>
+      <div class="details-grid">
+        <article class="detail-panel"><span class="panel-index">A / FEATURES</span><h3>Intelligence & ownership</h3><ul><li>Semantic data and machine-readable information</li><li>AI-powered and personalized services</li><li>Decentralized applications in some Web3 models</li><li>Blockchain-based records and digital assets</li><li>Greater focus on data control and interoperability</li></ul></article>
+        <article class="detail-panel"><span class="panel-index">B / EXAMPLES</span><h3>Technologies & ideas</h3><div class="example-list"><div><b>AI assistants</b><span>Tools that interpret prompts and context</span></div><div><b>Semantic Web standards</b><span>Structured, linked data</span></div><div><b>Blockchain applications</b><span>Shared records without one central database</span></div><div><b>Decentralized identity</b><span>Identity systems designed for user control</span></div></div></article>
+        <article class="detail-panel"><span class="panel-index">C / STUDENT IMPACT</span><h3>New ways to explore</h3><p>Students can use AI-supported tools to explore topics, receive learning assistance, and work with connected information. They also need digital literacy: checking AI outputs, protecting personal data, and understanding the risks and limits of emerging technologies.</p><div class="impact-chip">PERSONALIZATION · DATA · DIGITAL LITERACY</div></article>
+      </div>
+      <p class="note"><b>Important note:</b> Web 3.0 does not have one universally agreed definition. The Semantic Web and blockchain-based Web3 are related in some discussions, but they are not exactly the same concept.</p>
+    </section>
+
+    <section class="timeline-section section" id="timeline">
+      <div class="section-kicker">02 — A HISTORY OF CONNECTION</div>
+      <div class="timeline-heading"><h2>Milestones in<br><em>the making.</em></h2><p>The web did not appear all at once. It developed through ideas, technologies, and changing ways people use the internet.</p></div>
+      <div class="timeline">
+        <div class="timeline-item reveal"><span class="time-year">1989</span><span class="time-dot"></span><div><b>World Wide Web proposed</b><p>Tim Berners-Lee proposed a system for sharing information using linked documents.</p><small>FOUNDATION</small></div></div>
+        <div class="timeline-item reveal"><span class="time-year">1991</span><span class="time-dot"></span><div><b>First website goes online</b><p>The first website explained the World Wide Web project and how it worked.</p><small>EARLY WEB</small></div></div>
+        <div class="timeline-item reveal"><span class="time-year">1990s</span><span class="time-dot"></span><div><b>Web 1.0 expands</b><p>Static websites and directories make information available to more people.</p><small>READ-ONLY ERA</small></div></div>
+        <div class="timeline-item reveal"><span class="time-year">2000s</span><span class="time-dot"></span><div><b>Web 2.0 grows</b><p>Blogs, social networks, video-sharing sites, and collaborative platforms become popular.</p><small>PARTICIPATORY WEB</small></div></div>
+        <div class="timeline-item reveal"><span class="time-year">2010s</span><span class="time-dot"></span><div><b>Mobile & cloud collaboration</b><p>Smartphones and cloud applications make online collaboration part of everyday life.</p><small>CONNECTED LIFE</small></div></div>
+        <div class="timeline-item reveal"><span class="time-year">2020s+</span><span class="time-dot"></span><div><b>AI and decentralized ideas develop</b><p>AI services, semantic technologies, and blockchain-based applications continue to evolve.</p><small>EMERGING WEB</small></div></div>
+      </div>
+    </section>
+
+    <section class="impact-section section" id="impact">
+      <div class="section-kicker">03 — THE STUDENT EXPERIENCE</div>
+      <div class="impact-heading"><h2>How the web<br><em>changes learning.</em></h2><p>From accessing information to creating knowledge with others, every web generation brings opportunities and responsibilities.</p></div>
+      <div class="impact-cards">
+        <article class="impact-card reveal"><span>01 / ACCESS</span><div class="impact-icon">⌕</div><h3>Access to information</h3><p>Online resources make it easier to find explanations, references, tutorials, and learning materials.</p></article>
+        <article class="impact-card reveal"><span>02 / COMMUNICATION</span><div class="impact-icon">↗</div><h3>Communication</h3><p>Students can exchange messages, ask questions, and stay connected with teachers and classmates.</p></article>
+        <article class="impact-card reveal"><span>03 / COLLABORATION</span><div class="impact-icon">⌘</div><h3>Working together</h3><p>Shared documents, online classrooms, and communities support group projects and peer learning.</p></article>
+        <article class="impact-card reveal"><span>04 / RESPONSIBILITY</span><div class="impact-icon">◇</div><h3>Digital responsibility</h3><p>Students should verify information, respect others, protect privacy, and use technology ethically.</p></article>
+      </div>
+      <div class="quote-panel reveal"><span class="quote-mark">“</span><p>The web keeps changing — and students are not only users of that change. They can become thoughtful creators of what comes next.</p><span>FUTURE WEB MUSEUM / KEY TAKEAWAY</span></div>
+    </section>
+
+    <section class="closing section">
+      <div class="closing-orb"></div>
+      <div class="section-kicker">END OF EXHIBITION</div>
+      <h2>The next chapter<br>is <em>still loading.</em></h2>
+      <p>Thank you for exploring the evolution of the World Wide Web.</p>
+      <a class="button primary" href="#home">Back to the beginning ↑</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><span class="brand-mark">W<span>.</span></span><div><b>FUTURE / WEB MUSEUM</b><small>THE EVOLUTION OF THE WORLD WIDE WEB</small></div></div>
+    <div class="creator"><span>CREATED BY</span><b>JOSHUA S. MANDAR</b><a href="https://www.facebook.com/profile.php?id=61579364091412" target="_blank" rel="noopener noreferrer">Visit my Facebook profile ↗</a></div>
+    <div class="footer-end">A VIRTUAL MUSEUM PROJECT<br>© 2026 · EDUCATIONAL EXHIBITION</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
